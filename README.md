@@ -58,4 +58,4 @@ Detected Driver: MC2PA8201 (Original Nokia 6300)
 
 ## 📐 Schematic Diagram
 
-![Schematic Diagram](schematic.png)
+![Schematic Diagram](images/LCD-Nokia-PINOUT.jpg)
